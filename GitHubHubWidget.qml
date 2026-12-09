@@ -529,7 +529,7 @@ PluginComponent {
                     displayName: root.displayName
                     statusText: root.isError
                                 ? root.errorMessage
-                                : (root.isLoading ? "同步中..." : (root.totalContributions + " 次贡献" + (root.lastSyncTimeStr ? " · " + root.lastSyncTimeStr : "")))
+                                : (root.isLoading ? I18n.tr("Syncing...") : (root.totalContributions + " " + I18n.tr("contributions") + (root.lastSyncTimeStr ? " · " + root.lastSyncTimeStr : "")))
                     isLoading: root.isLoading
                     isError: root.isError
                     lastSyncTime: root.lastSyncTimeStr

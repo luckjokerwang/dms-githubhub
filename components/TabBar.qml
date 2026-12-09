@@ -47,7 +47,7 @@ Rectangle {
                 }
 
                 StyledText {
-                    text: "热力图"
+                    text: I18n.tr("Heatmap")
                     font.bold: root.activeTab === 0
                     font.pixelSize: Theme.fontSizeSmall
                     color: root.activeTab === 0 ? Theme.surfaceText : Theme.surfaceVariantText
@@ -129,7 +129,7 @@ Rectangle {
                 }
 
                 StyledText {
-                    text: "议题" + (root.issueCount > 0 ? " (" + root.issueCount + ")" : "")
+                    text: I18n.tr("Issues") + (root.issueCount > 0 ? " (" + root.issueCount + ")" : "")
                     font.bold: root.activeTab === 2
                     font.pixelSize: Theme.fontSizeSmall
                     color: root.activeTab === 2 ? Theme.surfaceText : Theme.surfaceVariantText
